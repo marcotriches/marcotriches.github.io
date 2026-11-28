@@ -2,7 +2,7 @@
 layout: post
 title:  "La Via degli Ospizi"
 date:  2022-01-27 11:00:00 +0100
-day: "dom, 8 mar 2026"
+day: "mar, 8 dic 2026"
 meeting: "07:00"
 category: dolomiti 
 difficult: 3
@@ -27,9 +27,9 @@ Aldo Stoppani, Il Bel Paese, 1876.
 
 **Difficoltà:** E (escursionistico)
 
-**Lunghezza:** 21 Km
+**Lunghezza:** 22 Km
 
-**Dislivello in salita:**  800 m. circa
+**Dislivello in salita:**  900 m. circa
 
 **Durata:** 9 ore circa
 
