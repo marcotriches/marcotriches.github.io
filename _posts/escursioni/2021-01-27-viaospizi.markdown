@@ -5,8 +5,8 @@ date:  2021-01-27 11:00:00 +0100
 day: "mar, 8 dic 2026"
 meeting: "07:00"
 category: dolomiti 
-difficult: 3
-image: viadegliospizi.jpg
+difficult: 2
+image: viadegliospizi1.jpg
 ---
 
 ## A piedi da San Gottardo a Agordo
