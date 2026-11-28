@@ -35,10 +35,12 @@ Aldo Stoppani, Il Bel Paese, 1876.
 
 **Costo:** 25€ Adulti
 
+**Portare:** Scarponi, vestiario a strati, Kway, acqua (1 litro e mezzo), snack e cibi energetici, pranzo al sacco, cambio vestiti e scarpe in auto, bastoncini chi li usa.
 
-**Portare:** Scarponi, vestiario a strati, Kway, guscio, cappello, guanti, acqua (1 litro e mezzo), pranzo al sacco + qualcosa da mangiare, frutta secca o snack, cambio vestiti in auto, bastoncini (chi li usa), torcia. 
+**Note:** Le guide si riservano di modificare l'itinerario in base alle condizioni ambientali di giornata. L'escursione verrà confermata con un minimo di 5 iscritti
 
+**Guida:** Marco Triches, Balza del Sole GAE LAGAP (tessera n.368)
+*Guida Naturalistica delle Marche*
+*Guida del Parco Nazionale Dolomiti Bellunesi*
 
-**Guida Parco:** Marco Triches, Balza del Sole GAE LAGAP (Tessera n.368)
-* Informazioni e prenotazioni: 3281834019 info@balzadelsole.com 
-
+**Informazioni e prenotazioni:** 3281834019 info@balzadelsole.com
