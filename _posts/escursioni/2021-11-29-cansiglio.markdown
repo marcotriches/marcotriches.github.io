@@ -1,13 +1,13 @@
 ---
 layout: post
-title:  "Foresta del Cansiglio (BL)"
-date:   2022-03-24 18:20:48 +0100
-day: "dom, 4 gen 2026"
-meeting: "09:00"
+title:  "Cansiglio Millifret"
+date:   2021-11-29 18:20:48 +0100
+day: "dom, 6 dic 2026"
+meeting: "08:00"
 category: dolomiti 
 distanza: 16 Km
 difficult: 2
-image: dbacansiglio2.jpg
+image: cansigliomillifret.jpg
 ---
 
 
@@ -20,19 +20,10 @@ Percorreremo i sentieri del Cansiglio con varie soste per l'ascolto della Natura
 
 Il percorso verrà accompagnato da letture dedicate ai luoghi e alla Natura.
 
-**Le prossime escursioni "Di buon auspicio":**
-
-
-**5 Gennaio:   Vette feltrine**
-Escursione alle pendici e sui primi versanti delle Vette feltrine, tra folklore, storie, alberi monumentali e sentieri nascosti. Siamo al confine tra la cultura alpina e quella di pianura, un ecotono culturale ricchissimo.
-
-**6 Gennaio:   Monti del Sole**
-Escursione selvaggia in uno degli angoli più inaccessibili delle Dolomiti. Un viaggio tra territori che non avremmo mai pensato esistessero così.
-
 
 **L'itinerario:**  Da località Rifugio Sant'Osvaldo (quota 1020 m) a località Pich e Valpiccola (1340 m). Percorso ad anello lungo il tracciato dell'Alta Via N.6 per il Col de la Feda e Vallorch. 
 
-**Ritrovo:** Pian Cansiglio ore 09.00
+**Ritrovo:** Tambre d'Alpago ore 08.00
 
 **Termine:** ore 15:00
 
@@ -44,10 +35,15 @@ Escursione selvaggia in uno degli angoli più inaccessibili delle Dolomiti. Un v
 
 **Durata:** 5 ore circa (incluse soste e pausa pranzo)
 
-**Costo escursione singola:** 25€
+**Costo:** 25€
 
-**Costo pacchetto Di buon auspicio:** 90€
+**Portare:** Scarponi, vestiario a strati, Kway, acqua (1 litro e mezzo), snack e cibi energetici, pranzo al sacco, cambio vestiti e scarpe in auto, bastoncini chi li usa.
 
-**Guida:** Marco Triches, Balza del Sole GAE LAGAP (tessera n.368) Guida Naturalistica delle Marche
+**Note:** Le guide si riservano di modificare l'itinerario in base alle condizioni ambientali di giornata. L'escursione verrà confermata con un minimo di 5 iscritti
+
+**Guida:** Marco Triches, Balza del Sole GAE LAGAP (tessera n.368)
+*Guida Naturalistica delle Marche*
+*Guida del Parco Nazionale Dolomiti Bellunesi*
 
 **Informazioni e prenotazioni:** 3281834019 info@balzadelsole.com
+
