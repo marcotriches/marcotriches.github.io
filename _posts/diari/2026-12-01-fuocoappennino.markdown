@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Fuoco Appennino, Capodanno"
-date:   2026-12-01 18:20:48 +0100
+date:   2026-12-01 12:20:48 +0100
 category: diari
 image: fuocoappennino2027.jpg
 ---
