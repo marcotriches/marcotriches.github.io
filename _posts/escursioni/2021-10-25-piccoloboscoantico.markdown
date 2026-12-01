@@ -7,7 +7,7 @@ meeting: "10:00"
 category: [appennino, educazione-ambientale]
 distanza: 4 Km
 difficult: 1
-image: piccoloboscoiantico.jpg
+image: piccoloboscoantico.jpg
 ---
 
 ## Scarponi ruggenti
