@@ -7,7 +7,7 @@ meeting: "09:00"
 category: appennino
 distanza: 15 Km
 difficult: 3
-image: sentierostelleamiche.jpg
+image: sentierostelleamiche1.jpg
 ---
 
 ## Un cammino appenninico
