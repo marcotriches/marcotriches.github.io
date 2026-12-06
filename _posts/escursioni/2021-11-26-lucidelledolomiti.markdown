@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Luci delle Dolomiti"
-date:  2021-11-28 11:00:00 +0100
+date:  2021-11-26 11:00:00 +0100
 day: "lun, 7 dic 2026"
 meeting: "14:30"
 category: dolomiti 
