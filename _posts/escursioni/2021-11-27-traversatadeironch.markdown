@@ -2,7 +2,7 @@
 layout: post
 title:  "Traversata dei Ronch"
 date:  2021-11-27 18:00:00 +0100
-day: "mar, 8 dic 2026"
+day: "lun, 7 dic 2026"
 meeting: "08:00"
 category: dolomiti 
 distanza: 16Km  
