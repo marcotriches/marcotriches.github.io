@@ -1,13 +1,13 @@
 ---
 layout: post
 title:  "Alberi per arrampicare"
-date:  2021-12-03 19:00:00 +0100
-day: "sab 28 nov 2026"
+date:  2021-10-25 19:00:00 +0100
+day: "sab 19 nov 2026"
 meeting: "10:00"
 category: [appennino, educazione-ambientale]
 distanza: 4 Km
 difficult: 1
-image: alberiarrampicabili.jpg
+image: albariarrampicare2.jpg
 ---
 
 ## Scarponi ruggenti
@@ -26,7 +26,7 @@ Le attività di **Scarponi ruggenti** sono rivolte a bambini dai 5 agli 11 anni,
 
 **Età adatta:** Da 5 a 11 anni 
 
-**Ritrovo:** Fobntecorniale (Montefelcino) ore 10:00 
+**Ritrovo:** Fontecorniale (Montefelcino) ore 10:00 
 
 **Rientro:** ore 12:00
 
