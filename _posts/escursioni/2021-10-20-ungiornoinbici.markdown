@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Un giorno in bici"
-date:  2021-10-26 19:00:00 +0100
+date:  2021-10-20 19:00:00 +0100
 day: "mer 23 dic 2026"
 meeting: "09:00"
 category: [appennino, educazione-ambientale]
