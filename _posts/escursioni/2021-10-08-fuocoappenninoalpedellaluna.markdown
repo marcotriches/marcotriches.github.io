@@ -53,9 +53,6 @@ Lungo il percorso ampi spazi ai racconti ambientati di **Fuoco Appennino**
 
 **Il calendario:**
 
-**29 Dicembre:   Alpe della Luna**
-Itinerario tra i più suggestivi, al confine con la provincia di Arezzo, tra faggete e resti della Linia Gotica
-
 **30 Dicembre:   Carpegna & Sasso Simone**
 Traversata dal monte Carpegna al Sasso Simone, tra boschi di querce e territori di confine.
 
