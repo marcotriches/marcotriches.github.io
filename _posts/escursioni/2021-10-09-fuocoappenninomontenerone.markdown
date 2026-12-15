@@ -54,8 +54,8 @@ Lungo il percorso ampi spazi ai racconti ambientati di **Fuoco Appennino**
 **29 Dicembre:   Alpe della Luna**
 Itinerario tra i più suggestivi, al confine con la provincia di Arezzo, tra faggete e resti della Linia Gotica
 
-**30 Dicembre:   Sasso Simone, Città del Sole**
-Classico giro ad anello dei due sassi: Sasso Simone e Simoncello, tra boschi tipici dell'Appennino, sentieri storici e visita ai resti della Città del Sole, terre di confine.
+**30 Dicembre:   Carpegna & Sasso Simone**
+Traversata dal monte Carpegna al Sasso Simone, tra boschi di querce e territori di confine.
 
 **31 Dicembre:   Bosco di Tecchie**
 Escursione tradizionale per Balza del Sole, l'ultimo giorno dell'anno nelle faggete suggestive della Riserva Naturale del Bosco di Tecchie.
