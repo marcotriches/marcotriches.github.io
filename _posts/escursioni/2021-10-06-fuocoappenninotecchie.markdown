@@ -2,7 +2,7 @@
 layout: post
 title:  "Fuoco Appennino: Bosco di Tecchie "
 date:  2021-10-06 18:00:00 +0100
-day: "mer, 31 dic 2025"
+day: "gio 31 dic 2025"
 meeting: "09:00"
 category: appennino 
 distanza: 11 Km
