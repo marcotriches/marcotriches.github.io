@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Fuoco Appennino:Carpegna & Sasso Simone"
+title:  "Fuoco Appennino: Carpegna & Sasso Simone"
 date:  2021-10-07 18:00:00 +0100
 day: "mer 30 dic 2025"
 meeting: "09:00"
