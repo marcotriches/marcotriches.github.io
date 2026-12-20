@@ -2,7 +2,7 @@
 layout: post
 title:  "Canto della Natura, giorno 1"
 date:  2021-10-05 18:00:00 +0100
-day: "dom 03 fen 2027"
+day: "dom 03 gen 2027"
 meeting: "09:00"
 category: appennino 
 distanza: 15 Km
