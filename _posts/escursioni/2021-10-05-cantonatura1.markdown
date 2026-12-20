@@ -5,35 +5,28 @@ date:  2021-10-05 18:00:00 +0100
 day: "dom 03 fen 2027"
 meeting: "09:00"
 category: appennino 
-distanza: 11 Km
-difficult: 2
-image: fuocoappenninotecchie26.jpg
+distanza: 15 Km
+difficult: 3
+image: cantonatura1.jpg
 ---
 
 ## Viaggio intimo e solitario nell'Appennino
 
-# Storie in cammino di fuochi, di camini, baite e montanari, fuggiaschi, boschi e montagna
+# Un cammino in due tappe nell'Alpe della Luna
 
-Appuntamento classico di Balza del Sole per l'ultimo giorno dell'anno al **Bosco di Tecchie**.
+Prima giornata di un cammino nel nostro Appennino più soilitario: l'Alpe della Luna. Comn partenza da Lamoli saliremo a Bocca Trabaria e al lungo crinale del Poggio i Tre Termini e Monte Sodo Pulito. Con il Sentiero Italia al Monte Maggiore e Monte dei Frati, bivacco Paolo Massi.
 
-Escursione intima d'Appennino all'interno del Bosco di Tecchie con un percorso che ci consentirà di esplorare alcuni dei luoghi più suggestivi: Cà Tecchie, la Faggeta Alta e la Valle del Fosso dei Cerreti. Un ultimo giorno dell'anno davvero solitario, silenzioso e suggestivo, negli ambienti e nei suoni della Natura invernale in uno dei boschi più antichi delle Marche.
-
-Si tratta dell'**ultima tappa** del nostro cammino. Appuntamento al prossimo anno!
-
-
-**Ritrovo:** Cantiano (PU) ore 09:00
-
-**Rientro:** 14:30 
+**Ritrovo:** Lamoli (PU) ore 09:00
 
 **Difficoltà:** Medio / E (Escursionistico)
 
-**Dislivello in salita:** 450 m. circa
+**Dislivello in salita:** 900 m. circa
 
-**Distanza:** 11 Km
+**Distanza:** 15 Km
 
-**Costo escursione singola:** 20€
+**Costo:** 25€
 
-**Portare:** Scarponi, vestiario a strati, Kway, giacca, cappello e guianti, acqua (1 litro e mezzo), pranzo al sacco, cambio vestiti e scarpe in auto, bastoncini chi li usa, torcia.
+**Portare:** Scarponi, vestiario a strati, Kway, giacca, cappello e guianti, acqua (1 litro e mezzo), pranzo e cena al sacco, cambio vestiti e scarpe in auto, bastoncini chi li usa, torcia.
 
 **Note:** Le guide si riservano di modificare l'itinerario in base alle condizioni ambientali di giornata. L'escursione verrà confermata con un minimo di 5 iscritti
 
