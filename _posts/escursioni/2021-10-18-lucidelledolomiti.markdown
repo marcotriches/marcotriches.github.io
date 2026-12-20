@@ -1,13 +1,13 @@
 ---
 layout: post
 title:  "Luci delle Dolomiti"
-date:  2021-11-26 11:00:00 +0100
-day: "lun, 7 dic 2026"
+date:  2021-10-18 11:00:00 +0100
+day: "dom, 27 dic 2026"
 meeting: "14:30"
 category: dolomiti 
 distanza: 8 Km
 difficult: 2
-image: lucidelledolomitiserva.jpg
+image: lucidelledolomitiserva1.jpg
 ---
 
 ## Una notte nel Parco Nazionale Dolomiti Bellunesi
@@ -24,13 +24,13 @@ Superato il Col Cavalin (1314 m) e il Valon de la Serva, si prosegue in salita f
 
 **Ritrovo:** Rifugio Col di Roanza, Belluno (BL) ore 14:30
 
-**Rientro:** ore 21:00 circa 
+**Rientro:** ore 20:00 circa 
 
 **Difficoltà:** E (escursionistico)
 
 **Dislivello in salita:**  700 m. circa
 
-**Durata:** 6 ore circa
+**Durata:** 5 ore circa
 
 **Costo:** 25€ 
 
