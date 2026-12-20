@@ -24,7 +24,7 @@ Prima giornata di un cammino nel nostro Appennino più soilitario: l'Alpe della 
 
 **Distanza:** 15 Km
 
-**Costo:** 25€
+**Costo:** 30€
 
 **Portare:** Scarponi, vestiario a strati, Kway, giacca, cappello e guianti, acqua (1 litro e mezzo), pranzo e cena al sacco, cambio vestiti e scarpe in auto, bastoncini chi li usa, torcia.
 
