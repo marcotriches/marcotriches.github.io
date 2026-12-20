@@ -7,7 +7,7 @@ meeting: "14:30"
 category: dolomiti 
 distanza: 8 Km
 difficult: 2
-image: lucidelledolomitiserva1.jpg
+image: lucidelledolomitimonteserva1.jpg
 ---
 
 ## Una notte nel Parco Nazionale Dolomiti Bellunesi
