@@ -14,9 +14,9 @@ image: cantonatura2.jpg
 
 # Un cammino in due tappe nell'Alpe della Luna
 
-Prima giornata di un cammino nel nostro Appennino più soilitario: l'Alpe della Luna. Comn partenza da Lamoli saliremo a Bocca Trabaria e al lungo crinale del Poggio i Tre Termini e Monte Sodo Pulito. Con il Sentiero Italia al Monte Maggiore e Monte dei Frati, bivacco Paolo Massi.
+Seconda giornata di cammino nell'Alpe della Luna con il passaggio per i resti dellas Linea Gotica, al Monte dei Frati, il Poggio Valalfio e Poggio Monterano. Rientro via Parchiule e Ranco Fabbro.
 
-**Ritrovo:** Lamoli (PU) ore 09:00
+**Termine:** Lamoli (PU) ore 17:00
 
 **Difficoltà:** Medio / E (Escursionistico)
 
