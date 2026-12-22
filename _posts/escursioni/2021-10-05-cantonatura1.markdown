@@ -2,12 +2,12 @@
 layout: post
 title:  "Canto della Natura, giorno 1"
 date:  2021-10-05 18:00:00 +0100
-day: "dom 3 gen 2027"
+day: "sab 2 gen 2027"
 meeting: "09:00"
 category: appennino 
 distanza: 15 Km
 difficult: 3
-image: cantonatura1.jpg
+image: cantonatura11.jpg
 ---
 
 ## Viaggio intimo e solitario nell'Appennino
