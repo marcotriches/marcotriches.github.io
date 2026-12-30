@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Carpegna, alberi monumentali"
-date:  2022-01-09 18:00:00 +0100
+date:  2021-10-02 18:00:00 +0100
 day: "mer 6 gen 2027"
 meeting: "10:00"
 category: appennino 
